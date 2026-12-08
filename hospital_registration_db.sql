@@ -1,31 +1,12 @@
--- phpMyAdmin SQL Dump
--- version 5.2.2
--- https://www.phpmyadmin.net/
---
--- Host: localhost:3306
--- Generation Time: Dec 08, 2026 at 02:33 AM
--- Server version: 8.4.3
--- PHP Version: 8.3.26
+
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
 SET time_zone = "+00:00";
 
 
-/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
-/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
-/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
-/*!40101 SET NAMES utf8mb4 */;
-
---
--- Database: `hospital_registration`
---
-
--- --------------------------------------------------------
-
---
--- Table structure for table `patients`
---
+CREATE DATABASE hospital_registration CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_as_ci;
+USE hospital_registration;
 
 CREATE TABLE `patients` (
   `id` int UNSIGNED NOT NULL,
@@ -58,7 +39,7 @@ INSERT INTO `patients` (`id`, `hospital_no`, `full_name`, `date_of_birth`, `sex`
 (11, 'HRS-2019-00011', 'Lukas Fischer', '1972-08-27', 'M', '08078416259', 'Bahnhofstrasse 22, Zurich, Switzerland', 'desk1', '2019-04-24 09:14:07', NULL),
 (12, 'HRS-2019-00012', 'Kehinde Balogun', '1993-10-05', 'F', '08031829746', '6 Adeniran Close, Ikeja, Lagos', 'desk1', '2019-05-03 12:41:58', NULL),
 (13, 'HRS-2019-00013', 'Musa Garba', '1951-02-16', 'M', '08052764301', '19 Barnawa Road, Kaduna', 'desk2', '2019-05-14 14:36:22', NULL),
-(14, 'HRS-2019-00014', 'Ugochukwu Eze', '0000-00-00', 'M', '08064019857', '8 Okpara Avenue, Enugu', 'desk1', '2019-05-24 08:48:30', NULL),
+(14, 'HRS-2019-00014', 'Ugochukwu Eze', '1997-05-12', 'M', '08064019857', '8 Okpara Avenue, Enugu', 'desk1', '2019-05-24 08:48:30', NULL),
 (15, 'HRS-2019-00015', 'Grace Akpan', '1978-03-29', 'F', '08097352614', '23 Aba Road, Port Harcourt', 'desk2', '2019-06-04 11:19:45', NULL),
 (16, 'HRS-2019-00016', 'Charlotte Pembroke', '1966-07-11', 'F', '08038174962', '3 Rosemary Gardens, Bath, United Kingdom', 'desk1', '2019-06-14 15:52:09', NULL),
 (17, 'HRS-2019-00017', 'ChloÃ© Dubois', '1990-02-26', 'F', '08057206834', '14 Marina Road, Lagos Island, Lagos', 'desk2', '2019-06-25 09:03:16', NULL),
@@ -368,6 +349,3 @@ ALTER TABLE `patients`
   MODIFY `id` int UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=301;
 COMMIT;
 
-/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
-/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
-/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
