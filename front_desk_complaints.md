@@ -18,7 +18,7 @@ Below are the problems the front desk has noticed. We are only describing what w
 
 **Same number given to two people.** On 11 May 2021, Ngozi Anyanwu and Peter Hargreaves were both given hospital number HRS-2021-00080. They are completely different people.
 
-**Wrong dates and changes not saving.** Some patients' date of birth shows as 30/11/-0001. One of them is Chioma Okonkwo (HRS-2020-00045). When we try to change her phone number, the screen says "Could not save changes".
+**Wrong dates of birth.** Some patients' date of birth shows as 30/11/-0001. One of them is Abdullahi Sanusi (HRS-2021-00093).
 
 Please let us know when someone can look at these. Staff are worried that patients may end up with the wrong records.
 
