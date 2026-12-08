@@ -2,7 +2,7 @@
 // db connection - used by every page
 $db_host = '127.0.0.1';
 $db_user = 'root';
-$db_pass = '';
+$db_pass = 'root';
 $db_name = 'hospital_registration';
 
 $conn = mysqli_connect($db_host, $db_user, $db_pass, $db_name, 8889);
